@@ -1,0 +1,192 @@
+<style>
+
+<style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      color: #333;
+      background-color: #fefaf6;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                  url('hg22.jpg') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 60px;
+      margin-bottom: 20px;
+      animation: fadeInDown 1.5s ease-out;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 800px;
+      line-height: 1.6;
+      animation: fadeInUp 2s ease-out;
+    }
+
+    .cta-button {
+      margin-top: 30px;
+      padding: 12px 28px;
+      font-size: 18px;
+      color: white;
+      background-color: #b76e79;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      font-family: 'Playfair Display', serif;
+      transition: background-color 0.3s ease;
+      animation: fadeInUp 2.5s ease-out;
+    }
+
+    .cta-button:hover {
+      background-color: #a15a65;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+html {
+  scroll-behavior: smooth;
+}
+
+    body {
+      scroll-behavior: smooth;
+    }
+
+   
+
+    .heading {
+      font-size: 3rem;
+      font-weight: bold;
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .pg {
+      padding: 30px;
+      background-color: #f9f9f9;
+      margin: 30px auto;
+      border-radius: 10px;
+      max-width: 900px;
+    }
+
+ 
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      z-index: 999;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    footer i {
+      margin: 0 10px;
+      color: white;
+    }
+    .paragraph{
+      text-align: center
+      ;
+    }
+
+
+    #imageCarousel .carousel-item img {
+  max-height: 800px;    /* Set your max height here */
+  object-fit: cover;    /* Ensures the image covers the area without distortion */
+  width: 80%;          /* Make the image full width */
+}
+#imageCarousel .carousel-inner {
+  max-height: 800px;   /* Same max height */
+  overflow: hidden;    /* Hide any overflow */
+}
+#bridal-packages {
+  max-width: 1140px;
+  margin: auto;
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.signup-bg {
+  background-image: url('.jpg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  opacity: ;
+}
+
+
+
+.signup-bg {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('mehndimg.jpg') center/cover no-repeat;
+}
+
+
+  </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

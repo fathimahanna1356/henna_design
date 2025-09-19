@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Image Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 30px;
+      color: #333;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.10);
+    }
+    .gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 15px;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#section1">hand desingn</a>
+      <a href="#section2">leg design</a>
+    </nav>
+  </header>
+
+  <h2 id="section1">hand design</h2>
+  <div class="gallery">
+    <img src="G3.JPG" alt="Image 3">
+    <img src="G4.JPG" alt="Image 4">
+    <img src="G5.JPG" alt="Image 5">
+    
+    <img src="G7.JPG" alt="Image 7">
+    <img src="G8.JPG" alt="Image 8">
+    <img src="G9.JPG" alt="Image 9">
+    <img src="G10.JPG" alt="Image 10">
+
+    <img src="G11.JPG" alt="Image 11">
+    <img src="G12.JPG" alt="Image 12">
+    <img src="G13.JPG" alt="Image 13">
+    <img src="G14.JPG" alt="Image 14">
+    <img src="G15.JPG" alt="Image 15">
+    <img src="G16.JPG" alt="Image 16">
+    <img src="G17.JPG" alt="Image 17">
+    <img src="G18.JPG" alt="Image 18">
+     <img src="hg23.JPG" alt="Image 18">
+     <img src="hg24.JPG" alt="Image 18">
+     <img src="hg22.JPG" alt="Image 18">
+
+
+  </div>
+  <div>
+  <h2 id="section2">leg images</h2>
+  <div class="gallery">
+<img src="G20.JPG" alt="Image 6">
+<img src="G21.JPG" alt="Image 6">
+<img src="G22.JPG" alt="Image 6">
+<img src="lg1.JPG" alt="Image 6">
+<img src="lg2.JPG" alt="Image 6">
+<img src="lg3.JPG" alt="Image 6">
+
+
+
+
+
+  </div>
+</body>
+</html>

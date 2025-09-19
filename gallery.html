@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Image Gallery</title>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #333;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      font-size: 16px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Section Titles */
+    h2 {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #444;
+      font-size: 26px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Section Containers */
+    .section-container {
+      background: white;
+      margin: 20px auto;
+      padding: 30px;
+      max-width: 1200px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Image Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: opacity 0.3s, transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      opacity: 0.7;
+      transform: scale(1.03);
+    }
+
+    /* Responsive Layout */
+    @media (max-width: 992px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+
+
+  </style>
+</head>
+<body>
+
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#section1">Hand Designs</a>
+    <a href="#section2">Leg Designs</a>
+  </nav>
+
+<!-- Back Button -->
+<div style="text-align:; margin: 40px 0;">
+  <button onclick="history.back()" style="
+    background-color: #333;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+  ">
+    ← 
+  </button>
+</div>
+
+
+
+
+  <!-- Hand Design Section -->
+  <div id="section1" class="section-container">
+    <h2>Hand Designs</h2>
+    <div class="gallery">
+      <img src="G3.JPG" alt="Image 3">
+      <img src="G4.JPG" alt="Image 4">
+      <img src="G5.JPG" alt="Image 5">
+      <img src="G8.JPG" alt="Image 8">
+      <img src="G9.JPG" alt="Image 9">
+      <img src="G11.JPG" alt="Image 11">
+      <img src="G12.JPG" alt="Image 12">
+      <img src="G13.JPG" alt="Image 13">
+      <img src="G14.JPG" alt="Image 14">
+      <img src="G15.JPG" alt="Image 15">
+      <img src="G16.JPG" alt="Image 16">
+      <img src="G17.JPG" alt="Image 17">
+      <img src="G18.JPG" alt="Image 18">
+      <img src="hg23.JPG" alt="Image 19">
+      <img src="hg24.JPG" alt="Image 20">
+      <img src="hg22.JPG" alt="Image 21">
+    </div>
+  </div>
+
+  <!-- Leg Design Section -->
+  <div id="section2" class="section-container">
+    <h2>Leg Designs</h2>
+    <div class="gallery">
+      <img src="G20.JPG" alt="Image 22">
+      <img src="G21.JPG" alt="Image 23">
+      <img src="G22.JPG" alt="Image 24">
+      <img src="lg1.JPG" alt="Image 25">
+      <img src="lg2.JPG" alt="Image 26">
+      <img src="lg3.JPG" alt="Image 27">
+      <img src="lg4.JPG" alt="Image 28">
+      <img src="lg5.JPG" alt="Image 29">
+    </div>
+  </div>
+
+</body>
+</html>
